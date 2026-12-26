@@ -1,0 +1,9 @@
+﻿/target
+cargo_errors.json
+cargo_errors.txt
+cargo_full.txt
+errors_summary.txt
+*.pdb
+*.log
+.DS_Store
+Thumbs.db
