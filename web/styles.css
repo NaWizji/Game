@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  background: #111;
+  overflow: hidden;
+  font-family: 'Courier New', monospace;
+  color: #0ff;
+}
+
+canvas {
+  display: block;
+  background: #000;
+}
+
+/* HUD glassmorphism */
+.hud {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  gap: 8px;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 255, 255, 0.2);
+  border-radius: 8px;
+  padding: 6px;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+  z-index: 10;
+}
+
+.hud-btn {
+  background: rgba(0, 255, 255, 0.2);
+  border: 1px solid rgba(0, 255, 255, 0.5);
+  color: #0ff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.hud-btn:hover {
+  background: rgba(0, 255, 255, 0.4);
+}
+
+.hud-select {
+  background: rgba(0, 255, 255, 0.2);
+  border: 1px solid rgba(0, 255, 255, 0.5);
+  color: #0ff;
+  padding: 4px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
